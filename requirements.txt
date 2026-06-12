@@ -1,0 +1,12 @@
+# Forzar torch CPU-only (build liviano en HF Spaces). Comentar si da problemas en local.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+groq
+python-dotenv
+requests
+chromadb
+sentence-transformers
+pypdf
+streamlit
+fpdf2
